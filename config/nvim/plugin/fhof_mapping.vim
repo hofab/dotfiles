@@ -100,7 +100,7 @@ noremap <LEADER>et :verbose set expandtab?<CR>
 nnoremap <LEADER>n :Yazi<CR>
 
 " determine highlight group of text under cursor
-nnoremap <LEADER>hg :echo "hi<" . synIDattr(synID(line("."),col("."),1),"name") . '> trans<' . synIDattr(synID(line("."),col("."),0),"name") ."> lo<" . synIDattr(synIDtrans(synID(line("."),col("."),1)),"name") . ">"<CR>
+nnoremap <LEADER>xs :echo "hi<" . synIDattr(synID(line("."),col("."),1),"name") . '> trans<' . synIDattr(synID(line("."),col("."),0),"name") ."> lo<" . synIDattr(synIDtrans(synID(line("."),col("."),1)),"name") . ">"<CR>
 
 " 4 spaces to tabs
 noremap <silent><f5> :%s/    /  /g<cr>
