@@ -73,15 +73,6 @@ vim.lsp.config.clangd = {
   filetypes = { "c", "cpp", "objc", "objcpp" },
   root_markers = { "compile_commands.json", "compile_flags.txt", ".root" },
   capabilities = capabilities,
-  settings = {
-    cpp = {
-      analysis = {
-        autoSearchPaths = true,
-        useLibraryCodeForTypes = true,
-        diagnosticMode = 'openFilesOnly',
-      },
-    },
-  },
 }
 
 -- Enable the LSP servers
