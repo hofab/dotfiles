@@ -86,6 +86,16 @@ vim.api.nvim_create_autocmd("BufEnter", {
     end,
 })
 
+vim.api.nvim_create_autocmd("OptionSet", {
+  pattern = "diff",
+  callback = function()
+    if #vim.fn.getbufinfo({ bufmodified = 0 }) > 0 and vim.fn.bufname():match("//[23]") == nil
+       and vim.fn.search("^<<<<<<<", "nw") > 0 then
+      vim.opt.diffopt:remove("linematch:40")
+    end
+  end,
+})
+
 -------------------------------------------------------------------------------
 -- PLUGINS
 -------------------------------------------------------------------------------
