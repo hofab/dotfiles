@@ -169,6 +169,9 @@ Plug("folke/which-key.nvim")
 -- better quick fix
 Plug("kevinhwang91/nvim-bqf")
 
+-- Markdown Preview in Firefox
+Plug("brianhuster/live-preview.nvim")
+
 -- reload/restart functionality while running
 Plug("famiu/nvim-reload")
 
